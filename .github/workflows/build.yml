@@ -13,3 +13,14 @@ jobs:
       - name: Build
         shell: cmd
         run: build.cmd
+
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc pkg-config libcairo2-dev libx11-dev libxfixes-dev libxext-dev libwayland-dev
+      - name: Build
+        run: sh linux/build.sh

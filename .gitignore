@@ -5,3 +5,6 @@
 *.zip
 .vs/
 fairylog.txt
+FairyCursor-linux-x86_64
+linux/layer-shell-client-protocol.h
+linux/layer-shell-protocol.c
